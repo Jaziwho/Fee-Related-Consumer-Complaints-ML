@@ -98,6 +98,15 @@ pip install pandas numpy matplotlib seaborn "scikit-learn>=1.2" joblib notebook
 
 Exact results depend on the original data snapshot and software environment. The corrected notebook has not been fully rerun end to end, so verify its outputs before submission.
 
+
+## Accessing Processed Datasets
+
+Extract `processed_datasets.zip` to obtain
+`processed_train.csv` and `processed_test.csv`.
+
+The datasets are compressed to comply with
+GitHub's browser upload size limit.
+
 ## Limitations and Next Steps
 
 The dataset covers six months and uses structured metadata rather than complaint narratives. Class imbalance and possible reporting biases limit interpretation. Assignment 2 will compare predictive models, evaluate class weighting and temporal features, and examine feature importance using minority-class recall and F1-score.
